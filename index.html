@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUPID | Hampers & More</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <a href="#" class="logo">cupid<span>♡</span></a>
+    <p>HAMPERS & MORE</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Our Hampers</a>
+    <a href="#custom">Customise</a>
+    <a href="#about">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A LITTLE LOVE, A LOT OF HAPPINESS</p>
+        <h1>A little happiness,<br>wrapped for you.</h1>
+        <p class="intro">
+          More than gifts, little pieces of happiness.
+          Discover thoughtful hampers made with love.
+        </p>
+        <a href="#shop" class="main-btn">Explore Hampers ♡</a>
+      </div>
+      <div class="hero-decoration">🎀</div>
+    </section>
+<section class="catalogue-notice">
+    <h2>A little update from CUPID ♡</h2>
+    <p>Our website is currently your little hamper catalogue!</p>
+    <p>Explore our collections and discover your favourites.</p>
+    <p><strong>For orders, DM us on Instagram ♡</strong></p>
+    <a href="https://www.instagram.com/cupid._.hampers_/" target="_blank">
+        @cupid._.hampers_
+    </a>
+</section>
+    <section class="section" id="shop">
+      <p class="eyebrow">MADE WITH LOVE</p>
+      <h2>Find Your Little Surprise</h2>
+      <p class="section-intro">Something special for every special moment.</p>
+
+      <div class="categories">
+        
+<article class="category" onclick="window.location.href='birthday.html'">
+  <div class="category-img">🎂</div>
+  <h3>Birthday Hampers</h3>
+  <p>Make their day extra magical.</p>
+  <span class="explore-link">Explore Collection →</span>
+</article>
+
+<article class="category" onclick="window.location.href='love.html'">
+  <div class="category-img">💗</div>
+  <h3>Love & Anniversary</h3>
+  <p>Little surprises, big feelings.</p>
+  <span class="explore-link">Explore Collection →</span>
+</article>
+
+<article class="category" onclick="window.location.href='self-care.html'">
+  <div class="category-img">🧸</div>
+  <h3>Self-care Hampers</h3>
+  <p>A little reminder to love yourself.</p>
+  <span class="explore-link">Explore Collection →</span>
+</article>
+
+<article class="category" onclick="window.location.href='chocolate.html'">
+  <div class="category-img">🍫</div>
+  <h3>Chocolate & Snacks</h3>
+  <p>Sweet treats for sweet moments.</p>
+  <span class="explore-link">Explore Collection →</span>
+</article>
+
+<article class="category" onclick="window.location.href='bestie.html'">
+  <div class="category-img">👯‍♀️</div>
+  <h3>Best Friend Hampers</h3>
+  <p>For your favourite human.</p>
+  <span class="explore-link">Explore Collection →</span>
+</article>
+
+<article class="category" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">
+  <div class="category-img">🎀</div>
+  <h3>Build Your Own</h3>
+  <p>Your hamper, your rules.</p>
+  <span class="explore-link">Explore Collection →</span>
+</article>
+
+      </div>
+    </section>
+
+    <section class="custom-section" id="custom">
+      <p class="eyebrow">YOUR IDEA, OUR MAGIC</p>
+      <h2>Make It Personal ♡</h2>
+      <p>
+        Choose your favourite goodies, colours and little details.
+        We'll help you create a hamper that feels truly yours.
+      </p>
+      <a href="#contact" class="main-btn">Create Your Hamper</a>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">A LITTLE ABOUT US</p>
+      <h2>Gifts That Feel Like Hugs</h2>
+      <p>
+        At CUPID, we believe that the smallest surprises can create
+        the happiest memories. Every hamper is thoughtfully put
+        together to make someone feel loved and special.
+      </p>
+      <p class="quote">"Where every little surprise feels special."</p>
+    </section>
+
+<section class="order-section" id="order">
+
+  <div class="order-heading">
+    <p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+    <h2>Create Your Dream Hamper ♡</h2>
+    <p>Let's turn your ideas into a little box of happiness.</p>
+  </div>
+
+  <form id="cupid-order">
+<input type="hidden" id="selected-hamper" name="selected-hamper">
+    <div class="form-card">
+      <div class="form-title">
+        <span>01</span>
+        <div>
+          <h3>Let's Get To Know You</h3>
+          <p>First, tell us who we're making magic for!</p>
+        </div>
+      </div>
+
+      <label>Your Name <span>*</span></label>
+      <input type="text" name="Customer name" placeholder="Enter your name" required>
+
+      <label>WhatsApp Number <span>*</span></label>
+      <input type="tel" name="Customer phone" placeholder="Enter your number" required>
+    </div>
+
+    <div class="form-card">
+      <div class="form-title">
+        <span>02</span>
+        <div>
+          <h3>The Hamper Details</h3>
+          <p>Tell us about your perfect surprise.</p>
+        </div>
+      </div>
+
+      <label>What's the occasion? <span>*</span></label>
+      <select name="Occasion" required>
+        <option value="">Select an occasion</option>
+        <option>Birthday</option>
+        <option>Anniversary</option>
+        <option>Couple Gift</option>
+        <option>Self-care</option>
+        <option>Graduation</option>
+        <option>Friendship</option>
+        <option>Just Because</option>
+        <option>Other</option>
+      </select>
+
+      <label>What's your budget? <span>*</span></label>
+      <select name="Budget" required>
+        <option value="">Select your budget</option>
+        <option>Below ₹300</option>
+        <option>₹300 – ₹500</option>
+        <option>₹500 – ₹800</option>
+        <option>₹800 – ₹1200</option>
+        <option>Above ₹1200</option>
+      </select>
+
+      <label>What would you like inside?</label>
+      <textarea name="Hamper contents" placeholder="Chocolates, skincare, jewellery, plushies, snacks..."></textarea>
+
+      <label>Choose your colour theme</label>
+      <input type="text" name="Colour theme" placeholder="Baby pink, lavender, pastel blue...">
+
+      <label>Choose your packaging</label>
+      <select name="Packaging">
+        <option value="">Select packaging</option>
+        <option>Gift Box</option>
+        <option>Basket</option>
+        <option>Surprise Packaging</option>
+        <option>Let CUPID decide!</option>
+      </select>
+    </div>
+
+    <div class="form-card">
+      <div class="form-title">
+        <span>03</span>
+        <div>
+          <h3>The Little Finishing Touches</h3>
+          <p>Let's make your hamper extra special.</p>
+        </div>
+      </div>
+
+      <label>Personalised message</label>
+      <textarea name="Personalised message" placeholder="Write a sweet little note..."></textarea>
+<label>When do you need your hamper? <span>*</span></label>
+<input type="date" name="Delivery date" required>
+
+<label>Is this a surprise gift?</label>
+<select name="Surprise gift">
+  <option value="">Choose an option</option>
+  <option>Yes, it's a surprise!</option>
+  <option>No, it's not a surprise</option>
+</select>
+      <label>Delivery location <span>*</span></label>
+      <input type="text" name="Delivery location" placeholder="Enter your city / area" required>
+
+      <label>Any other special requests?</label>
+      <textarea name="Special requests" placeholder="Tell us anything else you'd like us to know..."></textarea>
+    </div>
+
+    <div class="order-submit">
+      <p>Every little detail matters to us ♡</p>
+      <button type="submit" class="main-btn">Send My Order Enquiry ♡</button>
+      <small>We'll contact you to confirm your hamper and final pricing.</small>
+    </div>
+
+  </form>
+</section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">LET'S MAKE SOMEONE SMILE</p>
+      <h2>Let's Create Something Special!</h2>
+      <p>Have an idea for a hamper? We'd love to hear it.</p>
+      <a href="https://wa.me/" class="main-btn">Enquire on WhatsApp ♡</a>
+      <p class="small-note">Our contact details will be added here soon.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">cupid♡</div>
+    <p>More than gifts, little pieces of happiness.</p>
+    <p class="copyright">© 2027 CUPID Hampers & More</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    

@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUPID | Birthday Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="birthday-header">
+    <a href="index.html" class="back-link">← Back to CUPID</a>
+    <p class="eyebrow">MADE WITH LOVE ♡</p>
+    <h1>Birthday Collection</h1>
+    <p>Little boxes filled with birthday happiness.</p>
+  </header>
+
+  <main class="birthday-container">
+
+    <div class="birthday-product">
+      <img src="birthday-mini.jpg" alt="CUPID Mini hamper">
+      <div class="product-info">
+        <h2>CUPID MINI</h2>
+        <h3>₹199</h3>
+        <p>2 Dairy Milk mini chocolates, cute scrunchie, mini birthday card and handwritten note.</p>
+        <button onclick="orderHamper('CUPID MINI - ₹199')">Order Now ♡</button>
+      </div>
+    </div>
+
+    <div class="birthday-product">
+      <img src="birthday-classic.jpg" alt="CUPID Classic hamper">
+      <div class="product-info">
+        <h2>CUPID CLASSIC</h2>
+        <h3>₹399</h3>
+        <p>Dairy Milk chocolate, 2 mini chocolates, cute scrunchie, cute bracelet, birthday card and personalised letter.</p>
+        <button onclick="orderHamper('CUPID CLASSIC - ₹399')">Order Now ♡</button>
+      </div>
+    </div>
+
+    <div class="birthday-product">
+      <img src="birthday-premium.jpg" alt="CUPID Premium hamper">
+      <div class="product-info">
+        <h2>CUPID PREMIUM</h2>
+        <h3>₹699</h3>
+        <p>Dairy Milk Silk, 3 mini chocolates, cute bunny plushie, bracelet, keychain, stationery set and personalised letter.</p>
+        <button onclick="orderHamper('CUPID PREMIUM - ₹699')">Order Now ♡</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    function orderHamper(name) {
+      document.getElementById("order-message").textContent =
+        "You selected " + name + "! Please customise your hamper on our main website.";
+      document.getElementById("order-message").scrollIntoView({behavior:"smooth"});
+    }
+  </script>
+
+  <p id="order-message" class="order-message"></p>
+<script src="script.js"></script>
+</body>
+</html>

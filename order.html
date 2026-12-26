@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Your Order | CUPID</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="order-page">
+        <h1>CUPID ♡</h1>
+        <p>Let's create something special!</p>
+
+        <h2>Place Your Order</h2>
+
+        <form id="cupid-order">
+            <input type="hidden" id="selected-hamper" name="selected-hamper">
+<div class="selected-hamper">
+    <p>Your Selected Hamper ♡</p>
+    <h3 id="hamper-name">Loading...</h3>
+</div>
+<h2>Your Details ♡</h2>
+
+<label>Full Name</label>
+<input type="text" name="customerName" placeholder="Enter your full name" required>
+
+<label>Phone Number</label>
+<input type="tel" name="phone" placeholder="Enter your phone number" required>
+
+<label>Delivery Address</label>
+<textarea name="address" placeholder="Enter your complete delivery address" required></textarea>
+
+<label>Pincode</label>
+<input type="text" name="pincode" placeholder="Enter your pincode" required>
+<label>Preferred Delivery Date</label>
+
+<input type="date" name="deliveryDate" required>
+<label>Personalised Message ♡ (Optional)</label>
+<textarea
+    name="personalMessage"
+    placeholder="Write a sweet message for your hamper..."
+></textarea>
+<label>Special Instructions ♡ (Optional)</label>
+<textarea
+    name="specialInstructions"
+    placeholder="Any extra requests for your hamper?"
+></textarea>
+<button type="submit" class="place-order-btn">
+    Place Order ♡
+</button>
+<div class="instagram-contact">
+    <p>Need help with your order? ♡</p>
+    <a href="https://www.instagram.com/cupid._.hampers_?knvt=MW11YWxiZXFpeTNmcQ==" target="_blank">
+    Contact us on Instagram ♡
+</a>
+</div>
+        </form>
+    </section>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const hamper = params.get("hamper");
+
+    const hamperInput = document.getElementById("selected-hamper");
+    const hamperName = document.getElementById("hamper-name");
+
+    if (hamper) {
+        hamperInput.value = hamper;
+        hamperName.textContent = hamper;
+    } else {
+        hamperName.textContent = "No hamper selected";
+    }
+</script>
+<script type="module" src="order.js"></script>
+</body>
+</html>
